@@ -1,0 +1,166 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "errorRetry": "Please try again later.",
+    "emptyData": "No data available yet.",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "noImage": "No Image",
+    "none": "None",
+    "imageNotFound": "No images found.",
+    "imageAlt": "Image {{number}}",
+    "searchPlaceholder": "Search...",
+    "languageSwitcherLabel": "Language selection",
+    "switchToTurkish": "Switch to Turkish",
+    "switchToEnglish": "Switch to English"
+  },
+  "header": {
+    "logoAlt": "Logo",
+    "logoTextAlt": "Logo Text",
+    "cop31AriaLabel": "Go to COP31 page",
+    "cop31LogoAlt": "COP31 Türkiye Antalya",
+    "municipalityName": "Büyükçekmece Municipality",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "nav": {
+    "home": "Home",
+    "cop31": "COP31",
+    "aboutPresident": "About the Mayor",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "ourLogo": "Our Logo"
+  },
+  "hero": {
+    "siteName": "Green Workplace",
+    "highlight": "Project",
+    "subtitle": "Büyükçekmece Municipality Directorate of Licensing and Inspection",
+    "ctaPrimary": "Register Your Business",
+    "ctaSecondary": "Join the Bucep Group"
+  },
+  "press": {
+    "title": "Green Workplace in the Press",
+    "subtitle": "News coverage about the Green Workplace Project",
+    "playVideoAria": "{{name}}: play video",
+    "readArticle": "Read article",
+    "items": {
+      "greenWorkplace": "Green Workplace"
+    }
+  },
+  "footer": {
+    "brandLine1": "Green",
+    "brandLine2": "Workplace",
+    "logoAlt": "Green Workplace",
+    "directoryTitle": "Directorate of Licensing and Inspection",
+    "municipality": "Büyükçekmece Municipality",
+    "eMunicipality": "E-Municipality",
+    "contact": "Contact Us",
+    "applicationTerms": "Application Terms",
+    "socialTitle": "Social Media",
+    "facebook": "Facebook",
+    "xAccount": "X account",
+    "instagram": "Instagram",
+    "aboutTitle": "Green Workplace",
+    "description": "As Büyükçekmece Municipality, through the “Green Workplace Project”, we help our local businesses become environmentally friendly and energy efficient. We award certificates to businesses that complete the project and support them with reductions in taxes and fees. In this way, we protect the environment while helping businesses save on their energy bills.",
+    "copyright": "© {{year}} Büyükçekmece Municipality - All Rights Reserved."
+  },
+  "about": {
+    "pageTitle": "Green Workplaces Project",
+    "pageSubtitle": "A comprehensive eco-friendly transformation program designed to promote environmental awareness, sustainability, and energy efficiency in businesses",
+    "sections": {
+      "whatIs": {
+        "title": "What is a Green Workplace?",
+        "text": "As Büyükçekmece Municipality,\nthe Green Workplace Project was launched to increase energy efficiency in businesses, prevent or minimize energy losses, ensure the implementation of environmentally friendly measures, and raise awareness."
+      },
+      "whyGet": {
+        "title": "Why Should I Apply?",
+        "text": "Depending on the improvement achieved in your workplace's energy efficiency:\n- An improvement between 4% and 10% earns a Bronze Certificate and a 30% discount on licensing and signage fees.\n- An improvement between 10% and 16% earns a Silver Certificate and a 40% discount on licensing and signage fees.\n- An improvement between 16% and 22% earns a Gold Certificate and a 50% discount on licensing and signage fees.\n- An improvement of 22% or higher earns a Platinum Certificate and a 75% discount on licensing and signage fees."
+      },
+      "requirements": {
+        "title": "Application Requirements",
+        "text": "All businesses located in the Büyükçekmece district are eligible to apply for the Green Workplace Project."
+      }
+    }
+  },
+  "president": {
+    "title": "MAYOR'S MESSAGE",
+    "text": "The Green Workplace project was launched to increase energy efficiency in businesses across our city, prevent or minimize energy losses, promote environmentally friendly practices, and raise awareness. Through our Green Workplace Project, we aim to encourage businesses in our city to set individual sustainability goals and operate more efficiently and cleanly in terms of energy and the environment during inspections focused on energy saving, recovery, and environmental protection. It is a comprehensive initiative covering solutions such as energy-efficient equipment and systems, insulation, rehabilitation, process optimization, preventing or minimizing unnecessary energy consumption, waste energy, and energy losses, as well as recovering waste energy and adopting eco-friendly measures.",
+    "imageAlt": "Message from the Mayor of Büyükçekmece"
+  },
+  "contact": {
+    "pageTitle": "Contact Us",
+    "pageSubtitle": "For your questions, comments, and suggestions, you can use the contact channels below or fill out our contact form.",
+    "mapTitle": "Büyükçekmece Municipality Map",
+    "infoTitle": "Contact Information",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "workingHoursLabel": "Working Hours",
+    "workingHoursValue": "Monday - Friday: 08:30 - 17:30",
+    "formTitle": "Contact Form",
+    "formDescription": "Click the button below to be redirected to the relevant page to fill out our contact form.",
+    "formButton": "Go to Contact Form",
+    "formNote": "You will be redirected to an external page to fill out the form."
+  },
+  "brand": {
+    "pageTitle": "Our Logo and Brand Identity",
+    "pageDescription": "The Green Workplace Project logo represents eco-friendly transformation, energy efficiency, and sustainability. Developed by Büyükçekmece Municipality, this award-winning project aims to recognize and encourage environmentally conscious businesses. Our project logo and trademark registration certificate are presented below.",
+    "logoAlt": "Green Workplace Logo",
+    "certificateAlt": "Trademark Registration Certificate"
+  },
+  "cop31": {
+    "logoAlt": "COP31 Türkiye Antalya",
+    "heroTitleLine1": "From Büyükçekmece to the World Stage:",
+    "heroTitleLine2": "We Presented Our “Green Workplace” Project at COP31!",
+    "intro": "At the United Nations Climate Change Conference (COP31), where lasting solutions to global warming and climate change are sought, we introduced our <1>Green Workplace</1> project—launched in Büyükçekmece and widely successful locally—to the world. We are proud to share this transformation movement, initiated in 2023 with the vision of <3>“Micro efficiency, macro urban resilience”</3>, with decision-makers, environmental experts, and policymakers from around the globe.",
+    "section1Title": "The Power of Local Governments and Small Businesses in Climate Action",
+    "section1Text": "Recognizing that a large share of global emissions originates from densely populated cities, we emphasized in our COP31 presentation that the climate crisis cannot be solved by national policies alone, and that concrete models developed by local governments and local businesses serve as critical leverage.",
+    "section2Title": "“Micro Efficiency, Macro Urban Resilience”",
+    "section2Text": "We summarized the philosophy of our project—which drew great interest at the summit—with the principle of <1>“micro efficiency, macro urban resilience”</1>. We shared with experts how small savings achieved at individual businesses strengthen the city as a whole against climate crises and energy bottlenecks, rapidly reducing the carbon footprint of busy commercial districts.",
+    "section3Title": "An Invitation to Green Transformation",
+    "section3Text": "We aim for this green torch we lit in Büyükçekmece to serve as an example for local governments across Türkiye. For a sustainable future, we invite all local businesses to explore the guides on our website and join the <1>Green Workplace</1> family.",
+    "galleryRegionDesc": "carousel",
+    "galleryAriaLabel": "COP31 event photos",
+    "photoOpenAria": "Photo {{number}}: open full size",
+    "photoAlt": "Photo {{number}} from the COP31 event",
+    "enlarge": "View full screen ↗",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "pauseSlideshow": "Pause slideshow",
+    "playSlideshow": "Play slideshow",
+    "selectPhoto": "Select photo",
+    "goToPhoto": "Go to photo {{number}}",
+    "lightboxAriaLabel": "COP31 photo gallery",
+    "closeGallery": "Close gallery"
+  },
+  "partners": {
+    "pageTitle": "Green Workplaces",
+    "pageSubtitle": "Discover businesses that adopt eco-friendly production and service principles",
+    "sectionSubtitle": "Businesses adopting eco-friendly production and service principles",
+    "emptyPage": "No data available yet.",
+    "emptySection": "No businesses found...",
+    "notFound": "Business not found...",
+    "listTitle": "Other Businesses",
+    "listSubtitle": "Discover similar green workplaces",
+    "listEmpty": "No businesses to display",
+    "viewAll": "View All",
+    "defaults": {
+      "name": "No name",
+      "contact": "No contact person",
+      "activity": "No activity type"
+    },
+    "detail": {
+      "addressTitle": "Address Information",
+      "openAddress": "Full Address",
+      "neighborhood": "Neighborhood",
+      "street": "Street/Avenue",
+      "workingHours": "Working Hours",
+      "mapTitle": "Location Map",
+      "contactTitle": "Contact Information",
+      "contactPerson": "Contact Person",
+      "phone": "Phone",
+      "email": "Email"
+    }
+  }
+}

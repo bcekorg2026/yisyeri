@@ -1,0 +1,166 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "errorRetry": "Lütfen daha sonra tekrar deneyin.",
+    "emptyData": "Henüz hiç veri bulunmamaktadır.",
+    "close": "Kapat",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "noImage": "Resim Yok",
+    "none": "Yok",
+    "imageNotFound": "Görsel bulunamadı.",
+    "imageAlt": "Görsel {{number}}",
+    "searchPlaceholder": "Ara...",
+    "languageSwitcherLabel": "Dil seçimi",
+    "switchToTurkish": "Türkçeye geç",
+    "switchToEnglish": "İngilizceye geç"
+  },
+  "header": {
+    "logoAlt": "Logo",
+    "logoTextAlt": "Logo Yazısı",
+    "cop31AriaLabel": "COP31 sayfasına git",
+    "cop31LogoAlt": "COP31 Türkiye Antalya",
+    "municipalityName": "Büyükçekmece Belediyesi",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "cop31": "COP31",
+    "aboutPresident": "Başkan Hakkında",
+    "about": "Hakkımızda",
+    "contact": "Bize Ulaşın",
+    "ourLogo": "Logomuz"
+  },
+  "hero": {
+    "siteName": "Yeşil İşyeri",
+    "highlight": "Projesi",
+    "subtitle": "Büyükçekmece Belediyesi Ruhsat ve Denetim Müdürlüğü",
+    "ctaPrimary": "İşyerinizi Kaydedin",
+    "ctaSecondary": "Bücep Grubuna Katılın"
+  },
+  "press": {
+    "title": "Basında Yeşil İşyeri",
+    "subtitle": "Basında Yeşil İşyeri ile ilgili çıkan haberler",
+    "playVideoAria": "{{name}}: videoyu oynat",
+    "readArticle": "Haberi oku",
+    "items": {
+      "greenWorkplace": "Yeşil İşyeri"
+    }
+  },
+  "footer": {
+    "brandLine1": "Yeşil",
+    "brandLine2": "İşyeri",
+    "logoAlt": "Yeşil İşyeri",
+    "directoryTitle": "Ruhsat ve Denetim Müdürlüğü",
+    "municipality": "Büyükçekmece Belediyesi",
+    "eMunicipality": "E-Belediye",
+    "contact": "Bize Ulaşın",
+    "applicationTerms": "Başvuru Şartları",
+    "socialTitle": "Sosyal Medya",
+    "facebook": "Facebook",
+    "xAccount": "X hesabı",
+    "instagram": "İnstagram",
+    "aboutTitle": "Yeşil İşyeri",
+    "description": "Büyükçekmece Belediyesi olarak “Yeşil İşyeri Projesi” ile işletmelerimizi çevre dostu ve enerji verimli hale getiriyoruz. Projeyi tamamlayan işletmelerimize sertifikalar veriyor, vergi ve harçlarda indirimlerle destekliyoruz. Böylece hem çevreyi koruyor hem de işletmelerimizin enerji faturalarında tasarruf sağlıyoruz.",
+    "copyright": "© {{year}} Büyükçekmece Belediyesi - Tüm Hakları Saklıdır."
+  },
+  "about": {
+    "pageTitle": "Yeşil İşyerleri Projesi",
+    "pageSubtitle": "İşletmelerde çevre bilinci, sürdürülebilirlik ve enerji verimliliğini teşvik etmek için tasarlanmış kapsamlı bir çevre dostu dönüşüm programı",
+    "sections": {
+      "whatIs": {
+        "title": "Yeşil İşyeri Nedir?",
+        "text": "Büyükçekmece Belediyesi olarak;\nİşyerlerinde enerji verimliliğini artırmak, enerji kayıplarını önlemek veya en aza indirmek, çevre dostu önlemlerin uygulanmasını sağlamak ve farkındalık yaratmak amacıyla Yeşil İşyeri Projesi başlatılmıştır."
+      },
+      "whyGet": {
+        "title": "Neden Almalıyım?",
+        "text": "İşyerinin enerji verimliliğinde yapacağı iyileşmeye göre:\n-İyileşme %4 ile %10 arası ise Bronz Sertifika verilerek ruhsat ve tabela ücretlerinde %30 indirim sağlanacaktır.\n-İyileşme %10 ile %16 arası ise Gümüş Sertifika verilerek ruhsat ve tabela ücretlerinde %40 indirim sağlanacaktır.\n-İyileşme %16 ile %22 arası ise Altın Sertifika verilerek ruhsat ve tabela ücretlerinde %50 indirim sağlanacaktır.\n-İyileşme %22 ve üzerinde ise Platin Sertifika verilerek ruhsat ve tabela ücretlerinde %75 indirim sağlanacaktır."
+      },
+      "requirements": {
+        "title": "Başvuru Şartları",
+        "text": "Büyükçekmece ilçesindeki tüm işyerleri Yeşil İşyeri projesine müracaat edebilir."
+      }
+    }
+  },
+  "president": {
+    "title": "BAŞKANIN MESAJI",
+    "text": "Yeşil İşyeri projemizin amacı şehrimiz genelinde işyerlerinde enerji verimliliğini artırmak, enerji kayıplarını önlemek veya en aza indirmek, çevre dostu önlemlerin uygulanmasını sağlamak ve farkındalık yaratmak amacıyla Yeşil İşyeri projesi başlatılmıştır. Yeşil İşyeri Projemiz ile şehrimizde bulunan işletmelerin faaliyetlerinde çevreci davranışlar hususunda bireysel hedefler koyulmasının, enerji tasarrufu, kazanımı ve çevrenin korunmasına yönelik olarak yapılacak denetimlerde enerji ve çevre konusunda daha verimli ve temiz olarak çalışmasını sağlamaktır. Enerji verimli ekipman ve sistem kullanımı, yalıtım, rehabilitasyon ve proses düzenleme gibi yollarla; gereksiz enerji kullanımının atık enerjinin, enerji kayıp ve kaçaklarının önlenmesi veya en aza indirilmesi ile birlikte atık enerjinin geri kazanılması ve çevre dostu önlemler gibi konulardaki çözümleri de kapsayan bir projedir.",
+    "imageAlt": "Büyükçekmece Belediye Başkanı mesajı"
+  },
+  "contact": {
+    "pageTitle": "İletişime Geçin",
+    "pageSubtitle": "Soru, görüş ve önerileriniz için aşağıdaki iletişim kanallarını kullanabilir veya iletişim formumuzu doldurabilirsiniz.",
+    "mapTitle": "Büyükçekmece Belediyesi Haritası",
+    "infoTitle": "İletişim Bilgileri",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "workingHoursLabel": "Çalışma Saatleri",
+    "workingHoursValue": "Pazartesi - Cuma: 08:30 - 17:30",
+    "formTitle": "İletişim Formu",
+    "formDescription": "İletişim formumuzu doldurmak için aşağıdaki butona tıklayarak ilgili sayfaya yönlendirileceksiniz.",
+    "formButton": "İletişim Formuna Git",
+    "formNote": "Form doldurma işlemi için harici bir sayfaya yönlendirileceksiniz."
+  },
+  "brand": {
+    "pageTitle": "Logomuz ve Marka Kimliğimiz",
+    "pageDescription": "Yeşil İşyeri Projesi’nin logosu, çevre dostu dönüşümü, enerji verimliliğini ve sürdürülebilirliği temsil eder. Büyükçekmece Belediyesi tarafından geliştirilen bu ödüllü proje, doğaya duyarlı iş yerlerinin tanınması ve teşvik edilmesini amaçlamaktadır. Projemizin logosu ve marka tescil belgesi aşağıda sunulmuştur.",
+    "logoAlt": "Yeşil İşyeri Logosu",
+    "certificateAlt": "Marka Tescil Belgesi"
+  },
+  "cop31": {
+    "logoAlt": "COP31 Türkiye Antalya",
+    "heroTitleLine1": "Büyükçekmece’den Dünya Sahnesine:",
+    "heroTitleLine2": "COP31 Kürsüsünde “Yeşil İşyeri” Projemizi Anlattık!",
+    "intro": "Küresel ısınma ve iklim değişikliğine karşı kalıcı çözüm yollarının arandığı Birleşmiş Milletler İklim Değişikliği Konferansı’nda (COP31), Büyükçekmece’de hayata geçirdiğimiz ve yerelde büyük başarı yakalayan <1>Yeşil İşyeri</1> projemizi tüm dünyaya tanıttık. 2023 yılında <3>“Mikro verimlilik, makro kentsel dirençlilik”</3> vizyonuyla başlattığımız bu dönüşüm hareketini, dünyanın dört bir yanından gelen karar vericiler, çevre uzmanları ve politika yapıcılarla paylaşmanın gururunu yaşıyoruz.",
+    "section1Title": "İklim Mücadelesinde Yerel Yönetimlerin ve Esnafın Gücü",
+    "section1Text": "Küresel emisyonların büyük bölümünün yoğun nüfuslu şehirlerden kaynaklandığı bilinciyle, COP31’deki sunumumuzda iklim krizinin yalnızca ulusal politikalarla çözülemeyeceğini; yerel yönetimlerin ve esnafın geliştirdiği somut modellerin kritik bir kaldıraç rolü üstlendiğini vurguladık.",
+    "section2Title": "“Mikro Verimlilik, Makro Kentsel Dirençlilik”",
+    "section2Text": "Zirvede büyük ilgi gören projemizin felsefesini <1>“mikro verimlilik, makro kentsel dirençlilik”</1> ilkesiyle özetledik. Tekil işletmelerde sağlanan küçük tasarrufların bütünde şehri iklim krizlerine ve enerji darboğazlarına karşı dirençli kıldığını, ticaretin yoğun olduğu bu alanların karbon ayak izini hızla küçülttüğünü uzmanlarla paylaştık.",
+    "section3Title": "Yeşil Dönüşüme Davet",
+    "section3Text": "Büyükçekmece’de yaktığımız bu yeşil meşalenin Türkiye genelindeki yerel yönetimlere örnek olmasını hedefliyoruz. Sürdürülebilir bir gelecek için tüm esnafımızı sitemizdeki rehberleri inceleyerek <1>Yeşil İşyeri</1> ailesine katılmaya davet ediyoruz.",
+    "galleryRegionDesc": "slayt gösterisi",
+    "galleryAriaLabel": "COP31 etkinlik fotoğrafları",
+    "photoOpenAria": "Fotoğraf {{number}}: tam boyutta aç",
+    "photoAlt": "COP31 etkinliğinden fotoğraf {{number}}",
+    "enlarge": "Tam ekran görüntüle ↗",
+    "previousPhoto": "Önceki fotoğraf",
+    "nextPhoto": "Sonraki fotoğraf",
+    "pauseSlideshow": "Slaytı duraklat",
+    "playSlideshow": "Slaytı oynat",
+    "selectPhoto": "Fotoğraf seç",
+    "goToPhoto": "{{number}}. fotoğrafa git",
+    "lightboxAriaLabel": "COP31 fotoğraf galerisi",
+    "closeGallery": "Galeriyi kapat"
+  },
+  "partners": {
+    "pageTitle": "Yeşil İşyerleri",
+    "pageSubtitle": "Çevre dostu üretim ve hizmet ilkelerini benimseyen işyerlerini keşfedin",
+    "sectionSubtitle": "Çevre dostu üretim ve hizmet ilkelerini benimseyen işyerleri",
+    "emptyPage": "Henüz veri bulunmamaktadır.",
+    "emptySection": "Firmalar bulunamadı...",
+    "notFound": "Firma bulunamadı...",
+    "listTitle": "Diğer İşyerleri",
+    "listSubtitle": "Benzer yeşil işyerlerini keşfedin",
+    "listEmpty": "Gösterilecek işyeri bulunamadı",
+    "viewAll": "Tümünü Görüntüle",
+    "defaults": {
+      "name": "İsim yok",
+      "contact": "Yetkili yok",
+      "activity": "Faaliyet türü yok"
+    },
+    "detail": {
+      "addressTitle": "Adres Bilgisi",
+      "openAddress": "Açık Adres",
+      "neighborhood": "Mahalle",
+      "street": "Cadde/Sokak",
+      "workingHours": "Çalışma Saatleri",
+      "mapTitle": "Konum Haritası",
+      "contactTitle": "İletişim Bilgileri",
+      "contactPerson": "Yetkili Kişi",
+      "phone": "Telefon",
+      "email": "E-posta"
+    }
+  }
+}
