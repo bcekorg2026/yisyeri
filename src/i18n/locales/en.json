@@ -33,25 +33,25 @@
     "ourLogo": "Our Logo"
   },
   "hero": {
-    "siteName": "Yeşil İşyerleri",
+    "siteName": "Yeşil İşyeri",
     "highlight": "Project",
     "subtitle": "Büyükçekmece Municipality Directorate of Licensing and Inspection",
     "ctaPrimary": "Register Your Business",
     "ctaSecondary": "Join the Bucep Group"
   },
   "press": {
-    "title": "Yeşil İşyerleri in the Press",
-    "subtitle": "News coverage about the Yeşil İşyerleri Project",
+    "title": "Yeşil İşyeri in the Press",
+    "subtitle": "News coverage about the Yeşil İşyeri Project",
     "playVideoAria": "{{name}}: play video",
     "readArticle": "Read article",
     "items": {
-      "greenWorkplace": "Yeşil İşyerleri"
+      "greenWorkplace": "Yeşil İşyeri"
     }
   },
   "footer": {
     "brandLine1": "Yeşil",
-    "brandLine2": "İşyerleri",
-    "logoAlt": "Yeşil İşyerleri",
+    "brandLine2": "İşyeri",
+    "logoAlt": "Yeşil İşyeri",
     "directoryTitle": "Directorate of Licensing and Inspection",
     "municipality": "Büyükçekmece Municipality",
     "eMunicipality": "E-Municipality",
@@ -61,31 +61,31 @@
     "facebook": "Facebook",
     "xAccount": "X account",
     "instagram": "Instagram",
-    "aboutTitle": "Yeşil İşyerleri",
-    "description": "As Büyükçekmece Municipality, through the “Yeşil İşyerleri Project”, we help our local businesses become environmentally friendly and energy efficient. We award certificates to businesses that complete the project and support them with reductions in taxes and fees. In this way, we protect the environment while helping businesses save on their energy bills.",
+    "aboutTitle": "Yeşil İşyeri",
+    "description": "As Büyükçekmece Municipality, we are making local businesses more environmentally friendly and energy-efficient through our “Yeşil İşyeri Project”. We award certificates to businesses that successfully complete the project and support them with discounts on taxes and fees. In this way, we both protect the environment and help businesses save on their energy bills.",
     "copyright": "© {{year}} Büyükçekmece Municipality - All Rights Reserved."
   },
   "about": {
     "pageTitle": "Yeşil İşyerleri Project",
-    "pageSubtitle": "A comprehensive eco-friendly transformation program designed to promote environmental awareness, sustainability, and energy efficiency in businesses",
+    "pageSubtitle": "A comprehensive environmentally friendly transformation programme designed to promote environmental awareness, sustainability and energy efficiency in businesses.",
     "sections": {
       "whatIs": {
-        "title": "What is Yeşil İşyerleri?",
-        "text": "As Büyükçekmece Municipality,\nthe Yeşil İşyerleri Project was launched to increase energy efficiency in businesses, prevent or minimize energy losses, ensure the implementation of environmentally friendly measures, and raise awareness."
+        "title": "What Is Yeşil İşyeri?",
+        "text": "As Büyükçekmece Municipality, we launched the Yeşil İşyeri Project with the aim of increasing energy efficiency in workplaces, preventing or minimising energy losses, ensuring the implementation of environmentally friendly measures, and raising awareness."
       },
       "whyGet": {
-        "title": "Why Should I Apply?",
-        "text": "Depending on the improvement achieved in your workplace's energy efficiency:\n- An improvement between 4% and 10% earns a Bronze Certificate and a 30% discount on licensing and signage fees.\n- An improvement between 10% and 16% earns a Silver Certificate and a 40% discount on licensing and signage fees.\n- An improvement between 16% and 22% earns a Gold Certificate and a 50% discount on licensing and signage fees.\n- An improvement of 22% or higher earns a Platinum Certificate and a 75% discount on licensing and signage fees."
+        "title": "Why Should I Get Certified?",
+        "text": "Depending on the level of improvement in the workplace’s energy efficiency:\n4% to 10% improvement: A Bronze Certificate is awarded, providing a 30% discount on business licence and signage fees.\n10% to 16% improvement: A Silver Certificate is awarded, providing a 40% discount on business licence and signage fees.\n16% to 22% improvement: A Gold Certificate is awarded, providing a 50% discount on business licence and signage fees.\n22% or more improvement: A Platinum Certificate is awarded, providing a 75% discount on business licence and signage fees."
       },
       "requirements": {
         "title": "Application Requirements",
-        "text": "All businesses located in the Büyükçekmece district are eligible to apply for the Yeşil İşyerleri Project."
+        "text": "All businesses located within the district of Büyükçekmece are eligible to apply for the Yeşil İşyeri Project."
       }
     }
   },
   "president": {
-    "title": "MAYOR'S MESSAGE",
-    "text": "The Yeşil İşyerleri project was launched to increase energy efficiency in businesses across our city, prevent or minimize energy losses, promote environmentally friendly practices, and raise awareness. Through our Yeşil İşyerleri Project, we aim to encourage businesses in our city to set individual sustainability goals and operate more efficiently and cleanly in terms of energy and the environment during inspections focused on energy saving, recovery, and environmental protection. It is a comprehensive initiative covering solutions such as energy-efficient equipment and systems, insulation, rehabilitation, process optimization, preventing or minimizing unnecessary energy consumption, waste energy, and energy losses, as well as recovering waste energy and adopting eco-friendly measures.",
+    "title": "MESSAGE FROM THE MAYOR",
+    "text": "The Yeşil İşyeri Project was launched with the aim of increasing energy efficiency in workplaces throughout our city, preventing or minimising energy losses, ensuring the implementation of environmentally friendly measures, and raising awareness.\nThrough our Yeşil İşyeri Project, we aim to encourage businesses operating in our city to set individual targets for environmentally responsible practices in their activities and to ensure that they operate more efficiently and cleanly in terms of energy and the environment through inspections focused on energy conservation, energy recovery and environmental protection.\nThe project also encompasses solutions involving the use of energy-efficient equipment and systems, insulation, rehabilitation and process optimisation, as well as the prevention or minimisation of unnecessary energy consumption, wasted energy, energy losses and leakages, the recovery of waste energy, and the implementation of environmentally friendly measures.",
     "imageAlt": "Message from the Mayor of Büyükçekmece"
   },
   "contact": {
@@ -105,21 +105,21 @@
   },
   "brand": {
     "pageTitle": "Our Logo and Brand Identity",
-    "pageDescription": "The Yeşil İşyerleri Project logo represents eco-friendly transformation, energy efficiency, and sustainability. Developed by Büyükçekmece Municipality, this award-winning project aims to recognize and encourage environmentally conscious businesses. Our project logo and trademark registration certificate are presented below.",
-    "logoAlt": "Yeşil İşyerleri Logo",
+    "pageDescription": "The logo of the Yeşil İşyeri Project represents environmentally friendly transformation, energy efficiency and sustainability. This award-winning project, developed by Büyükçekmece Municipality, aims to recognise and encourage environmentally responsible workplaces. The project logo and trademark registration certificate are presented below.",
+    "logoAlt": "Yeşil İşyeri Logo",
     "certificateAlt": "Trademark Registration Certificate"
   },
   "cop31": {
     "logoAlt": "COP31 Türkiye Antalya",
-    "heroTitleLine1": "From Büyükçekmece to the World Stage:",
-    "heroTitleLine2": "We Presented Our “Yeşil İşyerleri” Project at COP31!",
-    "intro": "At the United Nations Climate Change Conference (COP31), where lasting solutions to global warming and climate change are sought, we introduced our <1>Yeşil İşyerleri</1> project—launched in Büyükçekmece and widely successful locally—to the world. We are proud to share this transformation movement, initiated in 2023 with the vision of <3>“Micro efficiency, macro urban resilience”</3>, with decision-makers, environmental experts, and policymakers from around the globe.",
-    "section1Title": "The Power of Local Governments and Small Businesses in Climate Action",
-    "section1Text": "Recognizing that a large share of global emissions originates from densely populated cities, we emphasized in our COP31 presentation that the climate crisis cannot be solved by national policies alone, and that concrete models developed by local governments and local businesses serve as critical leverage.",
+    "heroTitleLine1": "From Büyükçekmece to the Global Stage:",
+    "heroTitleLine2": "We Presented Our “Yeşil İşyeri” Project at COP31!",
+    "intro": "At the United Nations Climate Change Conference (COP31), where lasting solutions to global warming and climate change are being sought, we introduced our <1>Yeşil İşyeri</1> project, implemented in Büyükçekmece and achieving significant local success, to the world. We are proud to share this transformation initiative, launched in 2023 with the vision of <3>“Micro Efficiency, Macro Urban Resilience,”</3> with decision-makers, environmental experts and policymakers from around the world.",
+    "section1Title": "The Power of Local Governments and Local Businesses in the Fight Against Climate Change",
+    "section1Text": "Recognising that a significant proportion of global emissions originates from densely populated cities, we emphasised in our COP31 presentation that the climate crisis cannot be addressed through national policies alone, and that practical models developed by local governments and local businesses play a critical role in driving change.",
     "section2Title": "“Micro Efficiency, Macro Urban Resilience”",
-    "section2Text": "We summarized the philosophy of our project—which drew great interest at the summit—with the principle of <1>“micro efficiency, macro urban resilience”</1>. We shared with experts how small savings achieved at individual businesses strengthen the city as a whole against climate crises and energy bottlenecks, rapidly reducing the carbon footprint of busy commercial districts.",
+    "section2Text": "We summarised the philosophy behind our project, which attracted considerable interest at the summit, through the principle of <1>“micro efficiency, macro urban resilience.”</1> We shared with experts how small-scale savings achieved by individual businesses can collectively make the city more resilient to climate crises and energy shortages, while rapidly reducing the carbon footprint of these commercially active areas.",
     "section3Title": "An Invitation to Green Transformation",
-    "section3Text": "We aim for this green torch we lit in Büyükçekmece to serve as an example for local governments across Türkiye. For a sustainable future, we invite all local businesses to explore the guides on our website and join the <1>Yeşil İşyerleri</1> family.",
+    "section3Text": "We aim for the green torch we have lit in Büyükçekmece to serve as an example for local governments across Türkiye. For a sustainable future, we invite all local businesses to explore the guides on our website and become part of the <1>Yeşil İşyeri</1> community.",
     "galleryRegionDesc": "carousel",
     "galleryAriaLabel": "COP31 event photos",
     "photoOpenAria": "Photo {{number}}: open full size",
