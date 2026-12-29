@@ -1,7 +1,9 @@
 import React, { useRef, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import { safePlay, safePause } from "./VideoControl";
 
 const ModalVideo = ({ src, onClose }) => {
+  const { t } = useTranslation();
   const videoRef = useRef(null);
 
   useEffect(() => {
@@ -32,7 +34,7 @@ const ModalVideo = ({ src, onClose }) => {
         {/* Kapatma butonu */}
         <button
           onClick={onClose}
-          aria-label="Kapat"
+          aria-label={t("common.close", "Kapat")}
           className="absolute top-2 right-2 text-white text-3xl font-bold hover:text-red-400 transition"
         >
           ×

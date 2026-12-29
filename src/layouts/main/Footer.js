@@ -1,9 +1,11 @@
 import { MapPin, Phone, Facebook, Twitter, Instagram } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 import siteConfig from "../../config/siteConfig";
 
 
 export default function Footer() {
+  const { t } = useTranslation();
 
   
   return (
@@ -14,8 +16,11 @@ export default function Footer() {
           {/* Logo, Contact */}
           <div >
             <a href="/" className="flex  items-center py-5">
-              <img src={siteConfig.LOGO} alt="Eşit İşyeri" className="h-20 " />
-            <h3 className="text-3xl font-bold text-white">Yeşil <br />İşyeri</h3>
+              <img src={siteConfig.LOGO} alt={t("footer.logoAlt", "Yeşil İşyeri")} className="h-20 " />
+            <h3 className="text-3xl font-bold text-white">
+              {t("footer.brandLine1", "Yeşil")} <br />
+              {t("footer.brandLine2", "İşyeri")}
+            </h3>
 
 
             </a>
@@ -43,7 +48,7 @@ export default function Footer() {
           {/* Navigation */}
           <div>
             <h3 className="text-lg mb-2 border-b-4 border-blue-400 inline-block pb-1">
-              {siteConfig.FOOTER.CONTENT_TITLE}
+              {t("footer.directoryTitle", siteConfig.FOOTER.CONTENT_TITLE)}
             </h3>
             <ul className="space-y-2">
               <li>
@@ -54,17 +59,17 @@ export default function Footer() {
                   rel="noreferrer"
                   className="hover:text-blue-400"
                 >
-                  {siteConfig.BELEDIYE_NAME}
+                  {t("footer.municipality", siteConfig.BELEDIYE_NAME)}
                 </a>
               </li>
               <li> <a href={`${siteConfig.E_BELEDIYE_URL}`} target="_blank" rel="noreferrer" className="hover:text-blue-400"
-                >{siteConfig.FOOTER_APP.IKI} </a>
+                >{t("footer.eMunicipality", siteConfig.FOOTER_APP.IKI)} </a>
               </li>
               <li> <a href="/iletisim" className="hover:text-blue-400">
-                  {siteConfig.FOOTER_APP.CONTACT_TITLE} </a>
+                  {t("footer.contact", siteConfig.FOOTER_APP.CONTACT_TITLE)} </a>
               </li>
               <li> <a href="/hakkimizda" className="hover:text-blue-400">
-                  {siteConfig.FOOTER_APP.CONDITION} </a>
+                  {t("footer.applicationTerms", siteConfig.FOOTER_APP.CONDITION)} </a>
               </li>
             </ul>
           </div>
@@ -72,7 +77,7 @@ export default function Footer() {
           {/* Social m. */}
           <div>
             <h3 className="text-lg mb-2 border-b-4 border-blue-400 inline-block pb-1">
-               {siteConfig.FOOTER_APP.SOCIAL_TITLE}
+               {t("footer.socialTitle", siteConfig.FOOTER_APP.SOCIAL_TITLE)}
             </h3>
             <ul className="space-y-3">
               <li className="flex items-center space-x-3">
@@ -83,7 +88,7 @@ export default function Footer() {
                   rel="noreferrer"
                   className="hover:underline"
                 >
-                 {siteConfig.FOOTER_APP.X}
+                 {t("footer.xAccount", siteConfig.FOOTER_APP.X)}
                 </a>
               </li>
               <li className="flex items-center space-x-3">
@@ -94,7 +99,7 @@ export default function Footer() {
                   rel="noreferrer"
                   className="hover:underline"
                 >
-                  {siteConfig.FOOTER_APP.INSTAGRAM}
+                  {t("footer.instagram", siteConfig.FOOTER_APP.INSTAGRAM)}
                 </a>
               </li>
               <li className="flex items-center space-x-3">
@@ -105,7 +110,7 @@ export default function Footer() {
                   rel="noreferrer"
                   className="hover:underline"
                 >
-                   {siteConfig.FOOTER_APP.FACEBOOK}
+                   {t("footer.facebook", siteConfig.FOOTER_APP.FACEBOOK)}
                 </a>
               </li>
             </ul>
@@ -114,10 +119,10 @@ export default function Footer() {
           {/* About text */}
           <div>
             <h3 className="text-lg mb-2 border-b-4 border-blue-400 inline-block pb-1">
-              {siteConfig.SITE_NAME}
+              {t("footer.aboutTitle", siteConfig.SITE_NAME)}
             </h3>
             <p className="text-sm leading-relaxed text-justify">
-              {siteConfig.FOOTER.DESCRIPTION}
+              {t("footer.description", siteConfig.FOOTER.DESCRIPTION)}
             </p>
           </div>
         </div>
@@ -127,7 +132,7 @@ export default function Footer() {
       <div className="py-4 bg-gray-800">
         <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
           <p className="text-sm text-gray-400 text-center md:text-left">
-            © {new Date().getFullYear()} {siteConfig.BELEDIYE_NAME} - Tüm Hakları Saklıdır.
+            {t("footer.copyright", `© ${new Date().getFullYear()} ${siteConfig.BELEDIYE_NAME} - Tüm Hakları Saklıdır.`, { year: new Date().getFullYear() })}
           </p>
           <ul className="flex space-x-4 mt-3 md:mt-0">
             <li>

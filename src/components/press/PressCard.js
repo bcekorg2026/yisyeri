@@ -1,13 +1,15 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 import MiniPreviewVideo from "./MiniPreviewVideo";
 
 const PressCard = ({ name, image, video, onClick, className = "" }) => {
+  const { t } = useTranslation();
   const isValidSrc = video && video.trim() !== "";
 
   return (
     <button
       type="button"
-      aria-label={`${name}: videoyu oynat`}
+      aria-label={t("press.playVideoAria", { name, defaultValue: `${name}: videoyu oynat` })}
       className={`group flex h-full w-full flex-col overflow-hidden rounded-lg bg-white text-left shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700 ${className}`}
       onClick={onClick}
     >

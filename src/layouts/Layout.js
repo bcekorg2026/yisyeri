@@ -1,5 +1,6 @@
 
 import { useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import Header from "../layouts/main/header/Header";
 import Footer from "../layouts/main/Footer";
 import CTAButton1 from "../components/button/CTAButton1";
@@ -7,7 +8,7 @@ import CTAButton2 from "../components/button/CTAButton2";
 import siteConfig from "../config/siteConfig";
 
 const Layout = ({ children }) => {
-
+  const { t } = useTranslation();
   const location = useLocation();
 
   // Anasayfa mı
@@ -25,9 +26,9 @@ const Layout = ({ children }) => {
       {/* Fixed CTA button */}
       {showCTA && (
         <div className="fixed bottom-6 left-4 right-4 flex justify-between z-50 md:left-6 md:right-6">
-          <CTAButton2 className ="cursor-pointer" isFixed={true} href={siteConfig.CTA2URL} >  {siteConfig.CTATEXT}
+          <CTAButton2 className ="cursor-pointer" isFixed={true} href={siteConfig.CTA2URL} >  {t("hero.ctaPrimary", siteConfig.CTATEXT)}
           </CTAButton2>
-          <CTAButton1 className ="cursor-pointer" isFixed={true} href={siteConfig.CTAURL} >   {siteConfig.CTATEXT}
+          <CTAButton1 className ="cursor-pointer" isFixed={true} href={siteConfig.CTAURL} >   {t("hero.ctaPrimary", siteConfig.CTATEXT)}
           </CTAButton1>
          
         </div>

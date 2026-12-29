@@ -1,8 +1,10 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import siteConfig from "../../config/siteConfig";
 
 const StoryCard = ({ id, name, image, extraInfo, index }) => {
+  const { t } = useTranslation();
   const navigate = useNavigate();
 
   const handleClick = () => {
@@ -19,12 +21,12 @@ const StoryCard = ({ id, name, image, extraInfo, index }) => {
         {image ? (
           <img
             src={image}
-            alt={name || siteConfig.defaultTexts.partnerName} 
+            alt={name || t("partners.defaults.name", siteConfig.DEFAULT_TEXTS.NAME)} 
             className="w-full h-full object-cover rounded-full border-4 border-blue relative z-10 shadow-lg"
           />
         ) : (
           <div className="w-full h-full bg-gray-200 rounded-full flex items-center justify-center text-gray-500 relative z-10">
-            Yok
+            {t("common.none", "Yok")}
           </div>
         )}
       </div>

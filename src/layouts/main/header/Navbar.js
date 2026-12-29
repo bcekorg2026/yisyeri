@@ -1,7 +1,18 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 import siteConfig from "../../../config/siteConfig";
+import LanguageToggle from "../../../components/button/LanguageToggle";
+
+const NAV_LINK_KEYS = {
+  "/": "nav.home",
+  "/cop31": "nav.cop31",
+  "/baskan-hakkinda": "nav.aboutPresident",
+  "/hakkimizda": "nav.about",
+  "/iletisim": "nav.contact",
+  "/logomuz": "nav.ourLogo",
+};
 
 const getNavLinkClassName = ({ isActive }) =>
   `relative border-b-2 py-1 text-lg font-medium whitespace-nowrap transition-colors duration-300 ${
@@ -11,6 +22,7 @@ const getNavLinkClassName = ({ isActive }) =>
   }`;
 
 const Navbar = () => {
+  const { t } = useTranslation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const handleLinkClick = () => {
@@ -28,18 +40,19 @@ const Navbar = () => {
               end={link.TO === "/"}
               className={getNavLinkClassName}
             >
-              {link.NAME}
+              {NAV_LINK_KEYS[link.TO] ? t(NAV_LINK_KEYS[link.TO], link.NAME) : link.NAME}
             </NavLink>
           ))}
       </nav>
 
-      {/* Hamburger */}
-      <div className="xl:hidden col-start-3 flex items-center justify-self-end">
+      {/* Mobile LanguageToggle + Hamburger */}
+      <div className="xl:hidden col-start-3 flex items-center justify-self-end gap-3">
+        <LanguageToggle />
         <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label={isMobileMenuOpen ? "Menüyü kapat" : "Menüyü aç"}
+          aria-label={isMobileMenuOpen ? t("header.closeMenu", "Menüyü kapat") : t("header.openMenu", "Menüyü aç")}
           aria-expanded={isMobileMenuOpen}
-          className="text-gray-700 focus:outline-none"
+          className="text-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 rounded"
         >
           {isMobileMenuOpen ? (
             <svg
@@ -85,7 +98,7 @@ const Navbar = () => {
                 onClick={handleLinkClick}
                 className={getNavLinkClassName}
               >
-                {link.NAME}
+                {NAV_LINK_KEYS[link.TO] ? t(NAV_LINK_KEYS[link.TO], link.NAME) : link.NAME}
               </NavLink>
             ))}
           </nav>
@@ -100,12 +113,12 @@ const Navbar = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            {siteConfig.CTATEXT}
+            {t("hero.ctaPrimary", siteConfig.CTATEXT)}
           </a>
 
           <img
             src={siteConfig.COP31_LOGO}
-            alt="COP31 Türkiye Antalya"
+            alt={t("header.cop31LogoAlt", "COP31 Türkiye Antalya")}
             className="h-12 w-auto max-w-full object-contain self-center"
           />
 
@@ -119,7 +132,7 @@ const Navbar = () => {
             >
               <img
                 src={siteConfig.LOGO2}
-                alt={siteConfig.BELEDIYE_NAME}
+                alt={t("header.municipalityName", siteConfig.BELEDIYE_NAME)}
                 className="h-12"
               />
             </a>

@@ -1,13 +1,15 @@
 import React, { useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const PartnerImages = ({ files }) => {
+  const { t } = useTranslation();
   // API'den gelen JSON string ise parse et
   const images = typeof files === "string" ? JSON.parse(files) : files || [];
   const [currentIndex, setCurrentIndex] = useState(0);
 
   if (images.length === 0) {
-    return <p className="text-gray-500 text-center">Görsel bulunamadı.</p>;
+    return <p className="text-gray-500 text-center">{t("common.imageNotFound", "Görsel bulunamadı.")}</p>;
   }
 
   const nextSlide = () => {
@@ -24,7 +26,7 @@ const PartnerImages = ({ files }) => {
       <div className="rounded-xl overflow-hidden shadow-md">
         <img
           src={images[currentIndex].src}
-          alt={images[currentIndex].label || `Görsel ${currentIndex + 1}`}
+          alt={images[currentIndex].label || t("common.imageAlt", { number: currentIndex + 1, defaultValue: `Görsel ${currentIndex + 1}` })}
           className="w-full h-80 object-cover"
         />
       </div>

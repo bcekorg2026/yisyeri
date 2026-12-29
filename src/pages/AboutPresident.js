@@ -1,8 +1,11 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 import siteConfig from "../config/siteConfig";
 import Layout from "../layouts/Layout";
 
 const AboutPresident = () => {
+  const { t } = useTranslation();
+
   return (
     <Layout>
     <div className="flex flex-col items-center bg-gray-100 py-16 mt-16 px-6">
@@ -15,15 +18,15 @@ const AboutPresident = () => {
           {/* Text */}
           <div className="flex flex-col justify-center  bg-gray-100 p-10">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 ">
-              {item.TITLE}
+              {t("president.title", item.TITLE)}
             </h2>
-            <p className="text-lg text-gray-600">{item.TEXT}</p>
+            <p className="text-lg text-gray-600">{t("president.text", item.TEXT)}</p>
           </div>
            {/* Image */}
           <div className="relative">
             <img
               src={item.IMAGE}
-              alt={item.TEXT}
+              alt={t("president.imageAlt", "Büyükçekmece Belediye Başkanı mesajı")}
               className="object-cover w-full h-full"
             />
             <div className="absolute inset-0" />

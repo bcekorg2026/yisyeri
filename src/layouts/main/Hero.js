@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import CTAButton1 from "../../components/button/CTAButton1";
 import CTAButton2 from "../../components/button/CTAButton2";
 import siteConfig from "../../config/siteConfig";
 
 const Hero = () => {
+  const { t } = useTranslation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeVideoIndex, setActiveVideoIndex] = useState(0);
 
@@ -51,10 +53,11 @@ const Hero = () => {
         {/* Hero İçeriği */}
         <div className="relative z-10 text-center px-4 md:px-0 animate-fadeIn">
           <h1 className="text-5xl md:text-6xl font-extrabold mb-4 drop-shadow-lg">
-            {siteConfig.SITE_NAME} <span className="text-yellow-400">{siteConfig.HERO_HIGHLIGHT}</span>
+            {t("hero.siteName", siteConfig.SITE_NAME)}{" "}
+            <span className="text-yellow-400">{t("hero.highlight", siteConfig.HERO_HIGHLIGHT)}</span>
           </h1>
           <p className="text-lg md:text-2xl mb-8 drop-shadow-md">
-            {siteConfig.SITE_DESCRIPTION_2}
+            {t("hero.subtitle", siteConfig.SITE_DESCRIPTION_2)}
           </p>
 
 
@@ -65,13 +68,13 @@ const Hero = () => {
               isFixed={false}
               href={siteConfig.CTA2URL}
             >
-              {siteConfig.CTA2TEXT}
+              {t("hero.ctaSecondary", siteConfig.CTA2TEXT)}
             </CTAButton2>
             <CTAButton1 className ="cursor-pointer"
               isFixed={false}
               href={siteConfig.CTAURL}
             >
-              {siteConfig.CTATEXT}
+              {t("hero.ctaPrimary", siteConfig.CTATEXT)}
             </CTAButton1>
           </div>
         </div>
@@ -86,13 +89,13 @@ const Hero = () => {
             isFixed={true}
             href={siteConfig.CTA2URL}
           >
-            {siteConfig.CTA2TEXT}
+            {t("hero.ctaSecondary", siteConfig.CTA2TEXT)}
           </CTAButton2>
           <CTAButton1 className ="cursor-pointer"
             isFixed={true}
             href={siteConfig.CTAURL}
           >
-            {siteConfig.CTATEXT}
+            {t("hero.ctaPrimary", siteConfig.CTATEXT)}
           </CTAButton1>
         </div>
       )}

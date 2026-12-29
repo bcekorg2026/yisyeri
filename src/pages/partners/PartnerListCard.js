@@ -1,17 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, User, Clock, Building } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import siteConfig from '../../config/siteConfig';
 
 
 const PartnerListCard = ({ partner }) => {
+    const { t } = useTranslation();
 
     //console.log('Partner data:', partner);
     
     const cells = partner.Cells || partner.cells || [];
-    const name = partner.isyeri_unvani || partner.name || cells[2]?.DisplayText || siteConfig.DEFAULT_TEXTS.NAME;
-    const yetkili = partner.yetkili_kisi || partner.yetkili || cells[3]?.DisplayText || siteConfig.DEFAULT_TEXTS.CONTACT;
-    const faaliyet = partner.faaliyet_turu || partner.faaliyet || cells[4]?.DisplayText || siteConfig.DEFAULT_TEXTS.ACTIVITY;
+    const name = partner.isyeri_unvani || partner.name || cells[2]?.DisplayText || t("partners.defaults.name", siteConfig.DEFAULT_TEXTS.NAME);
+    const yetkili = partner.yetkili_kisi || partner.yetkili || cells[3]?.DisplayText || t("partners.defaults.contact", siteConfig.DEFAULT_TEXTS.CONTACT);
+    const faaliyet = partner.faaliyet_turu || partner.faaliyet || cells[4]?.DisplayText || t("partners.defaults.activity", siteConfig.DEFAULT_TEXTS.ACTIVITY);
     const calismaSaati = partner.calisma_saati || partner.calismaSaati || cells[10]?.DisplayText || "";
     const mahalle = partner.mahalle || cells[7]?.DisplayText || "";
     const yolAdi = partner.yol_adi || partner.yolAdi || cells[8]?.DisplayText || "";

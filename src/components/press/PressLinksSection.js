@@ -1,8 +1,12 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 import siteConfig from "../../config/siteConfig";
 
-const PressLinksSection = () => (
-  <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+const PressLinksSection = () => {
+  const { t } = useTranslation();
+
+  return (
+    <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {siteConfig.PRESS_LINKS.map((item) => (
         <a
           key={item.id}
@@ -13,14 +17,15 @@ const PressLinksSection = () => (
         >
           <span className="text-xl font-semibold text-emerald-900">{item.title}</span>
           <span className="shrink-0 text-sm font-medium text-emerald-700">
-            Haberi oku{" "}
+            {t("press.readArticle", "Haberi oku")}{" "}
             <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-1">
               ↗
             </span>
           </span>
         </a>
       ))}
-  </div>
-);
+    </div>
+  );
+};
 
 export default PressLinksSection;
