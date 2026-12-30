@@ -97,7 +97,7 @@
     "phoneLabel": "Phone",
     "emailLabel": "Email",
     "workingHoursLabel": "Working Hours",
-    "workingHoursValue": "Monday - Friday: 08:30 - 17:30",
+    "workingHoursValue": "Monday - Friday: 08:30 - 17:00",
     "formTitle": "Contact Form",
     "formDescription": "Click the button below to be redirected to the relevant page to fill out our contact form.",
     "formButton": "Go to Contact Form",

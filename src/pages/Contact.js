@@ -85,7 +85,7 @@ const Contact = () => {
                 <Clock className="text-blue-600 mt-1 mr-4 flex-shrink-0" size={24} />
                 <div>
                   <h3 className="font-semibold text-gray-800">{t("contact.workingHoursLabel", "Çalışma Saatleri")}</h3>
-                  <p className="text-gray-700">{t("contact.workingHoursValue", "Pazartesi - Cuma: 08:30 - 17:30")}</p>
+                  <p className="text-gray-700">{t("contact.workingHoursValue", "Pazartesi - Cuma: 08:30 - 17:00")}</p>
                 </div>
               </div>
             </div>
