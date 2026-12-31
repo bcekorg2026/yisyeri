@@ -10,7 +10,7 @@ const Contact = () => {
   const externalFormUrl = "https://ulakbel.bcekmece.bel.tr/WebBasvuru/esitisyerioneri#";
 
   const handleRedirect = () => {
-    window.open(externalFormUrl, "_blank");
+    window.open(externalFormUrl, "_blank", "noopener,noreferrer");
   };
 
   return (

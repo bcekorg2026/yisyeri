@@ -30,7 +30,7 @@ export default function Footer() {
                 <a
                   href={`https://maps.google.com/?q=${encodeURIComponent(siteConfig.CONTACT.ADDRESS)}`}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:underline"
                 >
                   {siteConfig.CONTACT.ADDRESS}
@@ -56,13 +56,13 @@ export default function Footer() {
                 <a
                   href={siteConfig.BELEDIYE_URL}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-blue-400"
                 >
                   {t("footer.municipality", siteConfig.BELEDIYE_NAME)}
                 </a>
               </li>
-              <li> <a href={`${siteConfig.E_BELEDIYE_URL}`} target="_blank" rel="noreferrer" className="hover:text-blue-400"
+              <li> <a href={`${siteConfig.E_BELEDIYE_URL}`} target="_blank" rel="noopener noreferrer" className="hover:text-blue-400"
                 >{t("footer.eMunicipality", siteConfig.FOOTER_APP.IKI)} </a>
               </li>
               <li> <a href="/iletisim" className="hover:text-blue-400">
@@ -85,7 +85,7 @@ export default function Footer() {
                 <a
                   href={siteConfig.SOCIAL_LINKS.X}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:underline"
                 >
                  {t("footer.xAccount", siteConfig.FOOTER_APP.X)}
@@ -96,7 +96,7 @@ export default function Footer() {
                 <a
                   href={siteConfig.SOCIAL_LINKS.INSTAGRAM}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:underline"
                 >
                   {t("footer.instagram", siteConfig.FOOTER_APP.INSTAGRAM)}
@@ -107,7 +107,7 @@ export default function Footer() {
                 <a
                   href={siteConfig.SOCIAL_LINKS.FACEBOOK}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:underline"
                 >
                    {t("footer.facebook", siteConfig.FOOTER_APP.FACEBOOK)}
@@ -139,7 +139,7 @@ export default function Footer() {
               <a
                 href={siteConfig.SOCIAL_LINKS.FACEBOOK}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="text-gray-400 hover:text-blue-500"
               >
                 <Facebook className="w-4 h-4" />
@@ -149,7 +149,7 @@ export default function Footer() {
               <a
                 href={siteConfig.SOCIAL_LINKS.X}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="text-gray-400 hover:text-blue-400"
               >
                 <Twitter className="w-4 h-4" />
@@ -159,7 +159,7 @@ export default function Footer() {
               <a
                 href={siteConfig.SOCIAL_LINKS.INSTAGRAM}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="text-gray-400 hover:text-pink-500"
               >
                 <Instagram className="w-4 h-4" />

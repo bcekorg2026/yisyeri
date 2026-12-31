@@ -9,6 +9,31 @@ import PageTitle from "./PageTitle";
 import { usePartners } from "../../hooks/UsePartners";
 import PartnerImages from "./PartnerImages";
 
+const ALLOWED_MAP_HOSTS = ["maps.google.com", "www.google.com", "google.com"];
+
+const getSafeMapEmbedUrl = (rawValue) => {
+  if (typeof rawValue !== "string") return null;
+  const trimmed = rawValue.trim();
+  if (!trimmed) return null;
+
+  const srcMatch = trimmed.match(/src\s*=\s*["']([^"']+)["']/i);
+  const candidate = srcMatch ? srcMatch[1].trim() : trimmed;
+
+  try {
+    const parsed = new URL(candidate);
+    if (
+      parsed.protocol !== "https:" ||
+      !ALLOWED_MAP_HOSTS.includes(parsed.hostname.toLowerCase()) ||
+      !parsed.pathname.startsWith("/maps")
+    ) {
+      return null;
+    }
+    return parsed.toString();
+  } catch {
+    return null;
+  }
+};
+
 const PartnerDetailsCard = ({ partner, loading, error }) => {
   const { t } = useTranslation();
   
@@ -36,6 +61,8 @@ const PartnerDetailsCard = ({ partner, loading, error }) => {
     eposta,
     faaliyet_turu,
   } = partner;
+
+  const safeMapUrl = getSafeMapEmbedUrl(harita_kodu);
 
   return (
     <div className="max-w-6xl mx-auto space-y-8">
@@ -92,16 +119,20 @@ const PartnerDetailsCard = ({ partner, loading, error }) => {
           )}
 
           {/* Map */}
-          {harita_kodu && (
+          {safeMapUrl && (
             <div className="bg-white rounded-2xl p-6 shadow-md border border-gray-100">
               <h2 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center border-b border-gray-200 pb-2">
                 <MapPin className="text-blue-600 mr-3" size={28} />
                 {t("partners.detail.mapTitle", "Konum Haritası")}
               </h2>
               <div className="rounded-xl overflow-hidden shadow-md">
-                <div
-                  className="w-full h-80"
-                  dangerouslySetInnerHTML={{ __html: harita_kodu }}
+                <iframe
+                  src={safeMapUrl}
+                  title={t("partners.detail.mapTitle", "Konum Haritası")}
+                  className="w-full h-80 border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
                 />
               </div>
             </div>

@@ -45,7 +45,11 @@ const CTAButton = ({
     onClick(e);
   }
   if (href) {
-    window.open(href, target, rel);
+    const windowFeatures =
+      typeof rel === "string" && rel.trim()
+        ? rel.trim().split(/[\s,]+/).join(",")
+        : "noopener,noreferrer";
+    window.open(href, target, windowFeatures);
   }
 };
 

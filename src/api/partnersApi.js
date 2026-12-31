@@ -32,7 +32,7 @@
 
   export const getPartner = async (id) => {
     try {
-      const response = await api.get(`/partners/${id}`);
+      const response = await api.get(`/partners/${encodeURIComponent(id)}`);
       return response.data || null;
     } catch (err) {
       handleAxiosError(err);
