@@ -3,13 +3,13 @@ import { useTranslation, Trans } from "react-i18next";
 import "./Cop31.css";
 import siteConfig from "../config/siteConfig";
 import Layout from "../layouts/Layout";
-import patternImage from "../assets/images/desen.webp";
-import tulipImage from "../assets/images/lale.webp";
+import patternImage from "../assets/images/desen.png";
+import tulipImage from "../assets/images/lale.png";
 
 const cop31ImageContext = require.context(
   "../assets/images/cop31",
   false,
-  /\.webp$/i
+  /\.jpe?g$/i
 );
 const cop31Images = cop31ImageContext
   .keys()

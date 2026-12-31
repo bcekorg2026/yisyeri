@@ -3,7 +3,7 @@ import logo1 from "../assets/logos/Yesil_isyeri_logo1.png";
 import logo2 from "../assets/logos/Yesil_isyeri_logo2.png";
 import whiteYazi from "../assets/images/logo_yazi3.png";
 import logo from "../assets/logos/Yesil_isyeri_logo.png";
-import cop31Logo from "../assets/logos/COP31-logo.webp";
+import cop31Logo from "../assets/logos/COP31-logo.png";
 import tescil from "../assets/images/tescil.png";
 
 import basindabiz from "../assets/videos/basindabiz.mp4";
